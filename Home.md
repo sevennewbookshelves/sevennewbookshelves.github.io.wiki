@@ -5,7 +5,7 @@ Tips over boeken, cursussen, YouTube-video's en andere bronnen zijn welkom, maar
 ## Boeken/Cursussen/Youtube-video's
 
 ### Boek: _The Pragmatic Programmer_, van Andrew Hunt en David Thomas
-O.a. verkrijgbaar bij [bol.com](https://www.bol.com/nl/p/the-pragmatic-programmer/1001004000788751/)
+O.a. verkrijgbaar bij [bol.com](https://www.bol.com/nl/p/the-pragmatic-programmer/1001004000788751/).
 
 Ook al is het boek geschreven in 2000, de punten die hierin aangestipt worden zijn nog steeds revelant voor iedere programmeur. Dit boek gaat de meeste 'best practices' van het programmeren langs, van het DRY (Don't Repeat Yourself) tot tips voor het opzetten van een testing-beleid.
 
