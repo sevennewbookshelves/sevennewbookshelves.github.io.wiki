@@ -1,1 +1,0 @@
-Voor boeken over Python.
