@@ -15,3 +15,7 @@ Link: [https://www.youtube.com/watch?v=E-ZbrtoSuzw](https://www.youtube.com/watc
 Voor iedereen die graag zijn productiviteit wil maximaliseren en gebruik wilt leren maken van Vim; in deze presentatie legt Leeren Chang door aansprekende voorbeelden uit waarom Vim handig is en hoe je het moet gebruiken. Tip hierbij: in de video wordt dit niet genoemd, maar tegelijk wordt ook het programma 'ctags' gebruikt om bijvoorbeeld functie-definities te 'taggen'. Dit zorgt ervoor dat je binnen Vim een functie-aanroep kunt selecteren en met een druk op de knop naar de functie-definitie kan springen - ook als deze in een ander bestand staat.
 
 Ook al zit Tmux in de naam wordt dit niet uitgebreid toegelicht. Het is het ook zeker waard om te kijken naar Tmux als je veel werkt via SSH. Tmux geeft je namelijk de mogelijkheid om meerdere terminalvensters binnen een SSH verbinding te openen. Het geeft ook de mogelijkheid om terminal-sessies los te koppelen zodat deze sessies blijven draaien ook als je het SSH venster sluit. 
+
+### Website: [www.teachyourselfcs.com](www.teachyourselfcs.com)
+
+Voor iedereen die zichzelf graag Computer Science wilt leren maar niet weet waar hij of zij moet beginnen. Op deze website hebben Ozan Onay en Myles Byrne, van de Bradfield School of Computer Science in San Francisco, een curriculum samengesteld om als autodidact Computer Science te bestuderen.
