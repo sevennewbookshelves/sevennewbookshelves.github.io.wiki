@@ -20,6 +20,6 @@ Ook al zit Tmux in de naam wordt dit niet uitgebreid toegelicht. Het is het ook 
 
 Voor iedereen die zichzelf graag Computer Science wilt leren maar niet weet waar hij of zij moet beginnen. Op deze website hebben Ozan Onay en Myles Byrne, van de Bradfield School of Computer Science in San Francisco, een curriculum samengesteld om als autodidact Computer Science te bestuderen.
 
-### Website: [How a Kalman filter works, in picture](https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)
+### Website: [How a Kalman filter works, in pictures](https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)
 
 In technische velden is het Kalman filter een term die vaak voorbij komt vliegen maar zelden ook direct uitgelegd wordt. Deze blog-post laat aan de hand van een mooi voorbeeld zien dat de Kalman filter-techniek erop gebaseerd is op het terugvinden van een onderliggende, veranderende, _state_ waar alleen meetwaarden met ruis van beschikbaar zijn. 
