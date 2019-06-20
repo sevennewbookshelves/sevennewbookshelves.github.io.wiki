@@ -1,3 +1,4 @@
+* [Vergelijking van Pandas met R packages zoals dplyr](https://pandas.pydata.org/pandas-docs/stable/getting_started/comparison/comparison_with_r.html) Bij het overstappen van R naar Python kanhet leren van de functionaliteit van Pandas een uitdaging zijn. Deze webpagina laat zien hoe je veel gebruikte R routines uitdrukt in Pandas.
 # Python snippets
 
 Op deze pagina vind je een lijst met links naar handige Python snippets
