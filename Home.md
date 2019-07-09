@@ -23,3 +23,7 @@ Voor iedereen die zichzelf graag Computer Science wilt leren maar niet weet waar
 ### Website: [How a Kalman filter works, in pictures](https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)
 
 In technische velden is het Kalman filter een term die vaak voorbij komt vliegen maar zelden ook direct uitgelegd wordt. Deze blog-post laat aan de hand van een mooi voorbeeld zien dat de Kalman filter-techniek erop gebaseerd is op het terugvinden van een onderliggende, veranderende, _state_ waar alleen meetwaarden met ruis van beschikbaar zijn. 
+
+### Website: [Guide to software development, Netherlands eScience Center](https://guide.esciencecenter.nl/) 
+
+Een gids tot het opzetten van een onderhoudbaar open source-project van het Netherlands eScience Center.
