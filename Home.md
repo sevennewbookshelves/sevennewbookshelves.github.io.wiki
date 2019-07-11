@@ -26,4 +26,4 @@ In technische velden is het Kalman filter een term die vaak voorbij komt vliegen
 
 ### Website: [Guide to software development, Netherlands eScience Center](https://guide.esciencecenter.nl/) 
 
-Een gids tot het opzetten van een onderhoudbaar open source-project van het Netherlands eScience Center.
+Een gids tot het opzetten van een onderhoudbaar open source-project van het Netherlands eScience Center. De gids geeft o.a. tips voor code review, testing & continuous integration en hoe om te gaan met releases. 
