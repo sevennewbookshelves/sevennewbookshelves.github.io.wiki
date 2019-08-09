@@ -10,6 +10,7 @@
 
 # Packages
 * [bupaR](http://www.bupar.net/) ([CRAN](https://cran.r-project.org/web/packages/bupaR/index.html)) - Process mining in R. Dit package bevat vele functies die process mining in R erg vergemakkelijken in vergelijking met een aanpak met een data frame en een stel dplyr functies. Bijv. een functie die alle process geeft beginnende met event A en eindigend met event B. 
+* KFAS ([CRAN](https://cran.r-project.org/web/packages/KFAS/index.html)) - Tijdreeksanalyse d.m.v. structurele tijdreeksmodellen en state space models. Door middel van het expliciet specificeren van de verschillende componenten van een tijdreeks, bijv. niveau, trend en seizoen, is het mogelijk om accuraat voorspellingen te doen. 
 
 
 ***
