@@ -2,6 +2,8 @@ Plaats hier links naar openbare datasets. Deze kunnen van bedrijven, overheidsin
 
 * [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) 
 
+Voor software omtrent officiële statistiek, zie ook [Awesome Official Statistics Software](https://github.com/SNStatComp/awesome-official-statistics-software).
+
 ## Nederlandse Overheid
 
 * [Dataregister van de Nederlandse Overheid](https://data.overheid.nl/)
