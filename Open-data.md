@@ -11,10 +11,14 @@ Voor software omtrent officiële statistiek, zie ook [Awesome Official Statistic
 * [Politie](https://data.politie.nl/#/Politie/nl/)
 * [KNMI](https://data.knmi.nl/datasets)
 
-## Internationale overheid
+## Internationale Overheid
 ### Europa
 * [Eurostat](https://ec.europa.eu/eurostat/data/database)
 ### Buiten Europa
 * [US Census](https://data.census.gov/cedsci/?intcmp=aff_cedsci_banner)
 * [City of Chicago](https://data.cityofchicago.org/)
 
+## Wetenschappelijke instituten
+
+* [4TU.Centre for Research Data](https://data.4tu.nl/repository/) Verzamelplaats voor datasets uit wetenschappelijke onderzoek. Opgericht door de TU Delft, TU Eindhoven, Universiteit van Wageningen en Universiteit van Twente.
+* [Wetenschappelijke papers, PhD en Master theses van de TU Delft](https://repository.tudelft.nl/)
