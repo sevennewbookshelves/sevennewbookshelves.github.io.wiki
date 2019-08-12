@@ -27,3 +27,6 @@ In technische velden is het Kalman filter een term die vaak voorbij komt vliegen
 ### Website: [Guide to software development, Netherlands eScience Center](https://guide.esciencecenter.nl/) 
 
 Een gids tot het opzetten van een onderhoudbaar open source-project van het Netherlands eScience Center. De gids geeft o.a. tips voor code review, testing & continuous integration en hoe om te gaan met releases. 
+
+## Linux 
+* Tutorial/naslagwerk voor ['grep'](http://www.grymoire.com/Unix/Grep.html) en ['sed'](http://www.grymoire.com/Unix/Sed.html). Ook al zijn grep en sed meer dan 44 jaar oud, ze worden nog steeds veelvuldig gebruikt voor het zoeken in en het aanpassen van tekstbestanden. Dit komt omdat ze erg krachtig en efficiënt zijn en meegeleverd worden in iedere Linux-distributie. Deze tutorials introduceren stukje bij beetje de enorme set aan features van deze programma's.
