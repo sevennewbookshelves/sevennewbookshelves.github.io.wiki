@@ -12,6 +12,7 @@ Voor software omtrent officiële statistiek, zie ook [Awesome Official Statistic
 * [Koninklijk Nederlands Meteorologisch Instituut (KNMI)](https://data.knmi.nl/datasets)
 * [Centraal Plan Bureau (CPB)](https://www.cpb.nl/ramingsdata) Het CPB produceert economische ramingen. Zie ook de [historische collectie](https://cpb.contentdm.oclc.org/digital/) voor ramingen van voor 2016; deze cijfers zijn slechts in 'papieren' (bijv. PDF) vorm beschikbaar.
 * [Publieke Dienstverlening Op de Kaart (PDOK)](https://www.pdok.nl/datasets) Verzameling van openbare datasets binnen de overheid met geo-informatie.
+* [Linked Data Overheid (LiDO)](https://linkeddata.overheid.nl/front/portal/) Juridische documenten en regelgeving inclusief de verwijzingen tussen de documenten.
 
 ## Internationale Overheid
 ### Europa
