@@ -14,6 +14,9 @@ Voor software omtrent officiële statistiek, zie ook [Awesome Official Statistic
 * [Publieke Dienstverlening Op de Kaart (PDOK)](https://www.pdok.nl/datasets) Verzameling van openbare datasets binnen de overheid met geo-informatie.
 * [Linked Data Overheid (LiDO)](https://linkeddata.overheid.nl/front/portal/) Juridische documenten en regelgeving inclusief de verwijzingen tussen de documenten.
 
+Naast data, delen sommige overheidsinstanties ook stukken code.
+* [Gemeente Amsterdam, GitHub](https://github.com/Amsterdam)
+
 ## Internationale Overheid
 ### Europa
 * [Eurostat](https://ec.europa.eu/eurostat/data/database)
