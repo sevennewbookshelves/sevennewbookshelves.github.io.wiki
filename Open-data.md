@@ -16,6 +16,7 @@ Voor software omtrent officiële statistiek, zie ook [Awesome Official Statistic
 ## Internationale Overheid
 ### Europa
 * [Eurostat](https://ec.europa.eu/eurostat/data/database)
+* [European Data Portal](https://www.europeandataportal.eu/nl)
 ### Buiten Europa
 * [US Census](https://data.census.gov/cedsci/?intcmp=aff_cedsci_banner)
 * [City of Chicago](https://data.cityofchicago.org/)
