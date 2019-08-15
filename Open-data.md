@@ -7,9 +7,10 @@ Voor software omtrent officiële statistiek, zie ook [Awesome Official Statistic
 ## Nederlandse Overheid
 
 * [Dataregister van de Nederlandse Overheid](https://data.overheid.nl/)
-* [Centraal Bureau voor de Statistiek](https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS)
+* [Centraal Bureau voor de Statistiek (CBS)](https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS)
 * [Politie](https://data.politie.nl/#/Politie/nl/)
-* [KNMI](https://data.knmi.nl/datasets)
+* [Koninklijk Nederlands Meteorologisch Instituut (KNMI)](https://data.knmi.nl/datasets)
+* [Centraal Plan Bureau (CPB)](https://www.cpb.nl/ramingsdata) Het CPB produceert economische ramingen. Zie ook de [historische collectie](https://cpb.contentdm.oclc.org/digital/) voor ramingen van voor 2016; deze cijfers zijn slechts in 'papieren' (bijv. PDF) vorm beschikbaar.
 
 ## Internationale Overheid
 ### Europa
