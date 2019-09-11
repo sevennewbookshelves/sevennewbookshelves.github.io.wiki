@@ -32,6 +32,10 @@ Een reeks van 4 video's waar op een toegankelijke manier wordt ingegaan op de wi
 
 Een gids tot het opzetten van een onderhoudbaar open source-project van het Netherlands eScience Center. De gids geeft o.a. tips voor code review, testing & continuous integration en hoe om te gaan met releases. 
 
+### Artikel: [Ten Simple Rules for Reproducible Computational Research](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003285)
+
+In de wetenschap is het belangrijk dat onderzoeken repliceerbaar zijn. Dit geldt natuurlijk ook voor data science. In dit artikel worden 10 tips genoemd die je kunnen helpen in het repliceerbaar maken van je onderzoek zodat je het zelf of iemand anders nog eens kan herhalen.
+
 ### Website: [Rijks Innovatie Community](https://www.rijksinnovatiecommunity.nl/) en de [Innovatietoolkit](http://www.innovatietoolkit.org/) 
 
 Om vooruit te gaan moet je blijven innoveren. Om dit na te streven is binnen de Rijksoverheid de Rijks Innovatie Community opgezet. Door middel van een samenwerking tussen de Uitvoeringsorganisatie Bedrijfsvoering Rijk en de Universiteit Leiden is ook de Innovatietoolkit ontwikkeld. Deze 'toolkit' bestaat uit vele denk-opdrachten om innovatie te stimuleren.
