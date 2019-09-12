@@ -28,6 +28,10 @@ Kaggle is vooral bekend om de grote hoeveelheid Machine Learning-competities en 
 
 Een reeks van 4 video's waar op een toegankelijke manier wordt ingegaan op de wiskunde achter neurale netwerken. De maker 3blue1brown staat bekend om zijn heldere, visuele uitleg van wiskundige principes.
 
+### Website: [Arxiv-Sanity](http://www.arxiv-sanity.com/) 
+
+Op Arxiv-Sanity kan men een mooi overzicht vinden van de nieuwe papers op het gebied van Machine Learning en Artificial Intelligence e.d. op [ArXiv](https://arxiv.org/). Ook zijn er lijsten van de 'top' en 'most hyped' papers in de afgelopen periode te vinden. In deze lijsten worden de papers getoond die gebruikers het vaakst toegevoegd hebben aan de eigen bibliotheek en over welke papers het meest getweet wordt.
+
 ### Website: [Guide to software development, Netherlands eScience Center](https://guide.esciencecenter.nl/) 
 
 Een gids tot het opzetten van een onderhoudbaar open source-project van het Netherlands eScience Center. De gids geeft o.a. tips voor code review, testing & continuous integration en hoe om te gaan met releases. 
